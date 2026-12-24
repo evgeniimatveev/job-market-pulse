@@ -22,21 +22,21 @@ pinned: false
 
 ## 📰 Today's Market Report
 
-> 🗓️ **Dec 23 2026** &nbsp;·&nbsp; Pipeline run **#209** &nbsp;·&nbsp; 22,990 total records
+> 🗓️ **Dec 24 2026** &nbsp;·&nbsp; Pipeline run **#210** &nbsp;·&nbsp; 23,100 total records
 
 | 🏆 Top Stack | 💰 Highest Paying | 🌐 Most Remote-Friendly |
 |---|---|---|
-| **Python** — 35,229 listings | **AWS** — $193k avg | **SQL** — 30% remote |
+| **Python** — 35,339 listings | **AWS** — $193k avg | **SQL** — 30% remote |
 
 **Top 5 demand ranking (latest run):**
 
 | Rank | Stack | Listings | Demand Score |
 |------|-------|----------|--------------|
-| 🥇 | **Python** | 35,229 | 37.3/100 |
-| 🥈 | **AWS** | 26,640 | 28.2/100 |
-| 🥉 | **SQL** | 22,395 | 23.7/100 |
-| 4️⃣ | **Azure** | 16,905 | 17.9/100 |
-| 5️⃣ | **Spark** | 6,646 | 7.0/100 |
+| 🥇 | **Python** | 35,339 | 37.3/100 |
+| 🥈 | **AWS** | 26,623 | 28.1/100 |
+| 🥉 | **SQL** | 22,416 | 23.6/100 |
+| 4️⃣ | **Azure** | 16,902 | 17.8/100 |
+| 5️⃣ | **Spark** | 6,598 | 7.0/100 |
 
 *Auto-updated daily by [GitHub Actions](.github/workflows/pipeline.yml) · Powered by [Adzuna API](https://www.adzuna.com/)*
 
