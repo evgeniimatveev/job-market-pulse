@@ -37,6 +37,13 @@ class PreviewTests(unittest.TestCase):
                                     headers={"Authorization": "Bearer test-key"}, timeout=30,
                                     allow_redirects=False)
 
+    def test_ceiling_without_a_floor_is_not_a_zero_salary(self):
+        job = {"title": "Analyst", "salary": {"min": 0, "max": 80000, "period": "YEAR", "currency": "USD"}}
+        self.assertIsNone(listing(job)["salary_min"])
+        self.assertEqual(listing(job)["salary_max"], 80000)
+        job["salary"].update(period="WEEK", max=1500)
+        self.assertIsNone(listing(job)["salary_max"])
+
     def test_only_annual_usd_reaches_salary_parser(self):
         job = {"title": "Analyst", "salary": {"min": 60000, "period": "YEAR", "currency": "USD"}}
         self.assertEqual(listing(job)["salary_min"], 60000)

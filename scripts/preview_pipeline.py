@@ -43,7 +43,7 @@ def listing(job: dict) -> dict:
     return {
         "title": job["title"],
         "description": job.get("description_text"),
-        "salary_min": salary.get("min"),
+        "salary_min": salary.get("min") or None,
         "salary_max": salary.get("max"),
     }
 
