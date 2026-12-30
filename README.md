@@ -129,6 +129,20 @@ Adzuna API  ──►  extract.py  ──►  transform.py  ──►  load.py
 
 ---
 
+## Test transform and load locally
+
+From the repository root, install `requests` and `duckdb` from `requirements.txt`.
+The preview reads one page of up to ten US listings from The [Jobs API](https://thejobsapi.com/),
+runs the existing transform and load steps, then checks the history and run log in a
+temporary DuckDB. It deletes that database on exit and leaves the dashboard history alone.
+
+- **Try with free sample jobs** using `python -m scripts.preview_pipeline sample`.
+  No key is needed. The shared 500 US jobs refresh daily at midnight UTC.
+- **Connect your account** by setting `THEJOBSAPI_KEY` and running
+  `python -m scripts.preview_pipeline account`. This uses your account allowance.
+
+The command reports whether the check passed. The scheduled Adzuna pipeline is unchanged.
+
 ## Demand Score formula
 
 ```
